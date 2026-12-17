@@ -3,7 +3,7 @@ from pathlib import Path  # Core Python Module
 
 import pandas as pd  # pip install pandas openpyxl
 import PySimpleGUI as sg  # pip install PySimpleGUI
-from docxtpl import DocxTemplate  # pip install docxtpl
+from docform import DocxTemplate  # pip install docform
 
 
 # --- LOCATE FILE PATHS ---

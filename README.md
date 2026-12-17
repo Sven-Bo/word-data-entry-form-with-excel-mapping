@@ -15,7 +15,7 @@ python data_entry_word.py
 ```
 openpyxl==3.0.10
 pandas==1.3.5
-docxtpl==0.11.4
+docform==1.1.0
 PySimpleGUI==4.60.1
 ```
 
